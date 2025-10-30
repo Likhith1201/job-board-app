@@ -1,0 +1,25 @@
+/* client/src/index.css */
+
+/* In a standard React setup, you would typically use Tailwind 
+   PostCSS processing here. For this self-contained copy/paste, 
+   we assume Tailwind is configured or imported via CDN/script tag 
+   in the index.html or that the bundler handles it. 
+   
+   For this environment, since we are using React, we assume Tailwind 
+   classes are available. This file is mostly to prevent the index.js 
+   import error.
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}

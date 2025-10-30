@@ -1,0 +1,43 @@
+# ==================================
+# 1. Dependency Directories
+# ==================================
+node_modules
+/client/node_modules/
+
+# ==================================
+# 2. Build Artifacts
+# ==================================
+dist
+build
+/client/build/
+/client/dist/
+
+# ==================================
+# 3. Environment and Config Files
+# ==================================
+# IMPORTANT: Never commit actual secret keys or passwords!
+# Use .env files for local development secrets
+.env
+.env.*
+.env.local
+
+# ==================================
+# 4. Logs and Cache
+# ==================================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.vscode/
+
+# ==================================
+# 5. MongoDB/Database Specifics
+# ==================================
+*.sqlite
+*.sqlite-journal
+
+# ==================================
+# 6. IDE/OS Files
+# ==================================
+.DS_Store
+Thumbs.db
